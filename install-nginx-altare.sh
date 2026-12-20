@@ -24,7 +24,7 @@ set -e
 PORT="${PORT:-25826}"                                          # 监听端口（需与 Altare 控制台分配端口一致）
 WEB_ROOT="${WEB_ROOT:-/var/www/xlab}"                          # 网站根目录
 SITE_CONF="${SITE_CONF:-/etc/nginx/conf.d/xlab.conf}"           # nginx 站点配置文件
-AUTOSTART="${AUTOSTART:-/etc/profile.d/xlab-autostart.sh}"      # 开机自启脚本路径
+AUTOSTART="${AUTOSTART:-/etc/profile.d/nginx-autostart.sh}"     # 开机自启脚本路径（固定名，与站点无关，勿按站点改名）
 SERVER_NAME="${SERVER_NAME:-_}"                                 # server_name，默认通配
 INDEX_TITLE="${INDEX_TITLE:-It works!}"                         # 首页标题
 KILL_STUCK_APT="${KILL_STUCK_APT:-0}"                            # 是否自动清理卡死的 apt 进程（1=是）
